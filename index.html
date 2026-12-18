@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Personal Profile</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <article class="profile-card" aria-labelledby="profile-name">
+      <header class="card-header">
+        <span class="eyebrow">Personal profile</span>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+      </header>
+      <div class="identity">
+        <div class="avatar" id="avatar" aria-hidden="true"></div>
+        <div class="identity-text">
+          <h1 id="profile-name"></h1>
+          <p class="role" id="profile-role"></p>
+        </div>
+      </div>
+      <section class="skills-section" aria-labelledby="skills-title">
+        <h2 id="skills-title">Technical skills</h2>
+        <ul class="skills" id="skills-list"></ul>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
